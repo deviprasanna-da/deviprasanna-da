@@ -5,7 +5,7 @@ Aspiring Data Analyst skilled in SQL, Power BI, Excel, and Data Visualization.
 
 ## 📊 About Me
 - Focused on business insights and data-driven decision making
-- Projects: E-Commerce Churn Analysis | Zomato Restaurant Analytics
+- Projects: E-Commerce Customer Churn Analysis | Zomato Restaurant and Delivery Analysis
 - Currently learning Python for Data Analysis
 - Open to Data Analyst / Business Analyst opportunities
 
@@ -14,5 +14,5 @@ Aspiring Data Analyst skilled in SQL, Power BI, Excel, and Data Visualization.
 
 ## 📁 Projects
 - E-Commerce Customer Churn Analysis
-- Zomato Restaurant Analytics
+- Zomato Restaurant and Delivery Analysis
 
