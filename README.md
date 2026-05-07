@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**deviprasanna-da/deviprasanna-da** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Devi Prasanna 👋
+Aspiring Data Analyst skilled in SQL, Power BI, Excel, and Data Visualization.
 
-Here are some ideas to get you started:
+## 📊 About Me
+- Focused on business insights and data-driven decision making
+- Projects: E-Commerce Churn Analysis | Zomato Restaurant Analytics
+- Currently learning Python for Data Analysis
+- Open to Data Analyst / Business Analyst opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+`SQL` `Power BI` `Excel` `Statistics` `DAX` `Data Cleaning` `Pivot Analysis`
+
+## 📁 Projects
+- E-Commerce Customer Churn Analysis
+- Zomato Restaurant Analytics
+
